@@ -13,7 +13,7 @@ defmodule Regulator.Limit.AIMD do
   If less than half of the concurrency tokens were utilized in the window, Regulator
   leaves the concurrency limit as is, since there is no need for additional tokens.
 
-  Finally, if there was any errors that occured during the window, Regulator treats that
+  Finally, if there was any errors that occurred during the window, Regulator treats that
   as a backoff situation and will begin to reduce the concurrency limit.
 
   ## Options
